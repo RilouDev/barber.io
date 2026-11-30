@@ -1,75 +1,101 @@
+
+<div align="center">
+
 # ✂️ Barber.io
 
-### Encontre sua barbearia. Agende seu horário. Sem complicação.
+### Sua próxima experiência na barbearia começa aqui.
 
-O **Barber.io** é uma plataforma independente em desenvolvimento que busca conectar clientes a barbearias e profissionais, tornando a descoberta de serviços e o agendamento mais simples, rápido e intuitivo.
+**Descubra. Escolha. Agende.**
 
-O projeto nasceu com a proposta de modernizar a experiência de encontrar e agendar serviços de barbearia, aproximando clientes e estabelecimentos por meio da tecnologia.
+Uma plataforma em desenvolvimento para conectar clientes a barbearias e profissionais, simplificando a descoberta de serviços e o agendamento de horários.
+
+[🌐 Acessar demonstração](https://riloudev.github.io/barber.io/#cadastro)
+
+</div>
 
 ---
 
-## 💡 Sobre o projeto
+## 📌 Sobre o projeto
 
-A plataforma está sendo idealizada para oferecer duas experiências:
+O **Barber.io** é um projeto independente que busca modernizar a maneira como clientes encontram barbearias e como estabelecimentos organizam seus atendimentos.
 
-### 👤 Para clientes
+A proposta é criar um ambiente digital intuitivo, aproximando clientes e profissionais por meio de recursos de localização, visualização de serviços e agendamento.
+
+O projeto está em fase de desenvolvimento e validação, com uma primeira versão demonstrativa publicada.
+
+## ✨ Funcionalidades apresentadas
+
+### 👤 Experiência do cliente
 - Descoberta de barbearias próximas.
 - Visualização de serviços e preços.
 - Consulta de avaliações.
 - Escolha de profissionais.
-- Agendamento de horários.
+- Simulação de agendamento.
 
-### 💈 Para barbearias
-- Gerenciamento de agendamentos.
-- Organização da equipe.
-- Controle de disponibilidade.
-- Gerenciamento de serviços e preços.
-- Acompanhamento da operação.
+### 💈 Experiência da barbearia
+- Painel administrativo demonstrativo.
+- Visualização de agenda.
+- Organização de profissionais.
+- Controle demonstrativo de disponibilidade.
+- Indicadores de desempenho.
 
----
+> **Nota:** as funcionalidades da versão atual são demonstrativas. Agendamentos, pagamentos e sincronização em tempo real ainda não representam operações reais.
 
-## 🛠️ Tecnologias
+## 🖥️ Demonstração
 
-### Versão atual
-- HTML5
-- CSS3
-- JavaScript
+Acesse a versão publicada:
+
+🔗 https://riloudev.github.io/barber.io/
+
+## 🛠️ Tecnologias utilizadas
+
+| Tecnologia | Aplicação |
+|---|---|
+| HTML5 | Estrutura da aplicação |
+| CSS3 | Estilização e responsividade |
+| JavaScript | Interatividade e simulações |
+| Git e GitHub | Versionamento e hospedagem |
 
 ### Tecnologias planejadas
 - React
 - Supabase
 - PostgreSQL
-- APIs de mapas
+- APIs de mapas e geolocalização
 
----
+## 📱 Responsividade
 
-## 🚀 Status do desenvolvimento
+A interface foi desenvolvida considerando diferentes tamanhos de tela, incluindo dispositivos móveis, tablets e computadores.
 
-**Em desenvolvimento.**
+A experiência mobile faz parte das próximas etapas de aprimoramento do produto.
 
-O projeto possui uma primeira versão visual (MVP), com interface de demonstração e funcionalidades simuladas.
+## 🚀 Roadmap
 
-As próximas etapas incluem:
-- [ ] Migração da interface para React.
+- [x] Conceito e identidade visual.
+- [x] Desenvolvimento da landing page.
+- [x] Primeira versão demonstrativa.
+- [x] Publicação no GitHub Pages.
+- [ ] Aprimoramento da experiência mobile.
+- [ ] Migração da aplicação para React.
 - [ ] Implementação de autenticação.
 - [ ] Integração com banco de dados.
 - [ ] Agendamentos reais.
 - [ ] Painel administrativo funcional.
-- [ ] Integração com mapas e geolocalização.
-
----
+- [ ] Testes com barbearias parceiras.
 
 ## 🎯 Objetivo
 
-Construir uma solução digital que facilite a conexão entre clientes e barbearias, oferecendo praticidade para quem procura serviços e organização para quem os oferece.
-
----
+Desenvolver uma solução tecnológica que facilite a conexão entre clientes e barbearias, oferecendo praticidade para quem procura serviços e mais organização para quem os oferece.
 
 ## 👨‍💻 Desenvolvedor
 
-Projeto idealizado e desenvolvido independentemente por **Rafael José Fernandes Pereira Filho**.
+**Rafael**
 
-Estudante de Engenharia de Software, interessado em desenvolvimento de software, UI/UX e criação de soluções tecnológicas.
+Estudante de Engenharia de Software e desenvolvedor independente do Barber.io.
+
+
+
+- GitHub: [@RilouDev](https://github.com/RilouDev)
+- Projeto: [Barber.io](https://riloudev.github.io/barber.io/)
 
 ---
 
@@ -77,12 +103,16 @@ Estudante de Engenharia de Software, interessado em desenvolvimento de software,
 
 © 2026 Barber.io. Todos os direitos reservados.
 
-O nome, a identidade visual, o conceito de apresentação e os materiais originais deste projeto são de autoria de seus respectivos titulares.
+O código-fonte, a identidade visual e os materiais originais deste projeto são protegidos pela legislação aplicável de direitos autorais.
 
-A disponibilização pública deste repositório tem finalidade de demonstração e apresentação do projeto. Não é concedida, por este README, autorização para reprodução, distribuição ou exploração comercial dos materiais protegidos.
+A publicação deste repositório tem finalidade de demonstração e apresentação do projeto. Nenhuma licença de reutilização, reprodução ou exploração comercial é concedida por meio deste documento.
 
-Entre em contato para solicitações de uso ou colaboração.
+Para solicitações de uso ou colaboração, entre em contato com o desenvolvedor.
 
 ---
 
-**Barber.io — A experiência de barbearia começa aqui.**
+<div align="center">
+
+**Barber.io — Mais praticidade para quem corta. Mais facilidade para quem agenda.**
+
+</div>
